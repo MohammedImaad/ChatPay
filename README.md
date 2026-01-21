@@ -73,7 +73,16 @@ WALLET_ID=
 PRIVY_ID=
 PRIVY_SECRET=
 PRIVY_WALLET_URL=
+```
 ---
 
 ## Running the Project
+```
+python api_entry/main.py
+```
+## Run multiple bot workers
+```
+WORKER_ID=worker-1 python bot/main.py
+WORKER_ID=worker-2 python bot/main.py
+```
 
