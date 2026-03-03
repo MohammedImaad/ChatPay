@@ -1,12 +1,12 @@
-# ChatPay 🤖💸
+# SolChat 🤖💸
 
-ChatPay is a **non-custodial, AI-powered payment and commerce assistant** built on Telegram, designed for conversational interactions around wallets, payments, and AI-driven workflows.
+SolChat is a **non-custodial, AI-powered payment and commerce assistant** built on Telegram, designed for conversational interactions around wallets, payments, and AI-driven workflows.
 
 ---
 
 ## Overview
 
-ChatPay combines **conversational AI**, **asynchronous message processing**, and **crypto-native payments** to create a scalable, chat-first financial assistant.
+SolChat combines **conversational AI**, **asynchronous message processing**, and **crypto-native payments** to create a scalable, chat-first financial assistant.
 
 ---
 
